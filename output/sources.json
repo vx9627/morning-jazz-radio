@@ -1,243 +1,249 @@
 {
-  "generated_at": "2026-11-29T12:42:06.434759+09:00",
+  "generated_at": "2026-11-30T12:27:21.900184+09:00",
   "weather": {
     "신도림": {
-      "현재기온": 4.1,
+      "현재기온": 12.3,
       "현재강수mm": 0.0,
-      "날씨코드": 0,
-      "최고기온": 5.9,
-      "최저기온": -2.8,
-      "최대강수확률": 0
+      "날씨코드": 1,
+      "최고기온": 14.7,
+      "최저기온": 3.2,
+      "최대강수확률": 8
     }
   },
   "articles": [
     {
       "분야": "주요뉴스",
-      "제목": "‘조희대 탄핵 반대’냐 ‘내부 성찰과 자성’이냐…전국법관대표회의 30일 개최 - 경향신문",
-      "발행": "Sun, 29 Nov 2026 01:58:00 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCcy1nS3FHVEtyS1pnVkNSQ1NRTWt4Nm90TEtibEpPMWJjOE1kM05OZklVd3U0SnlYbExCU0VSQW1LcjRHMHBTT3IxM3NkU1YwQmw3SGk3Vno1QdIBX0FVX3lxTFBYS1JOSGpFODZYWGhidmMzMHdGWUtJNHloNHZ1b1ppTkRmT0oyODlrRTdVSTZyc1UwUmhQeElabmpnSTVKazZFdC15NkRMVTdOY19KaHU2alJIRDVmbWlN?oc=5"
+      "제목": "[속보] 세종시 중학교에 외부인 침입해 흉기 난동…3명 부상 - 한겨레",
+      "발행": "Mon, 30 Nov 2026 02:08:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14MUNmN1dlczR6Y05aUnFwZGFqeHdNVGZNeWRHVzVpaktrS2ZrLWwyS084ZG9Pd19kUlAzdlNJdm9IRWktSjk5d3V6X3JUa01DVzBCRnBmbmExMm90OEl0M0VNY0tFQXRm?oc=5"
     },
     {
       "분야": "주요뉴스",
-      "제목": "경찰, ‘리트 만점’ 고 이진우 씨 휴대전화 확보 - KBS 뉴스",
-      "발행": "Sun, 29 Nov 2026 02:39:00 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3SVN5MkdoeE1nbHZOY1R4cExnQVMtVDlwN3d3cTRHallnMWlueFRtSEdvMFJDMF91NU5DTEJTZjdBSVIza2theGdfcm90ZzF5TlFld0xlQnhObzg?oc=5"
+      "제목": "‘당원권 정지 2년’ 최민희 “정치적 사망선고…할 수 있는 모든 것 하겠다” - 한겨레",
+      "발행": "Mon, 30 Nov 2026 01:21:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuWTk1MXVXSlpwNVJnSVloVnlYb2lDVjVzTnRGVEJwOXp4eUhOY1lLVEp3SktxaG5NMDJRSDJuSFRHR3pmSVZYT1p5S1ZxcnQxT3VGSzliUkt2NlJ1WktEWnVzWGlDX01UREE?oc=5"
     },
     {
       "분야": "주요뉴스",
-      "제목": "인천 영흥도 야산서 불…다친 사람 없어 - KBS 뉴스",
-      "발행": "Sun, 29 Nov 2026 00:57:00 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XdHlRMlQ3YTBQeHRIR0lKTUxNT3VEQ3o4OFNQdDZtemxoMlVGcDJnVjZKZDlVNWZ3SUhVSXlmc0FsTGNjRmVYZUI4UDEzNk84OEl5ZHJGbVhlbFU?oc=5"
+      "제목": "신화통신 \"김정은, 중국 국빈 방문 예정\"...북미회담의 조건 전달하나 - YTN",
+      "발행": "Mon, 30 Nov 2026 01:24:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuQmhEczRVUzRTS0daQ25jMG5VcGQ5WFg4Y0RLSzRqRXpnbEQtenVqcEF5Y0lfVG5OZ2pUcGtvaHlLeWp6TWVYNHY5MnRJLWZZelp2bFNZcHhVdFVJWmc?oc=5"
     },
     {
       "분야": "주요뉴스",
-      "제목": "이 대통령, 주문진시장 깜짝 방문…온누리상품권으로 노가리·오징어 구입 - 한겨레",
-      "발행": "Sun, 29 Nov 2026 03:00:00 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vb1V2ZFQwcHJyTUxKMXQ2OVloQmVxRnhfTkZadzNCMHdYbDc1T2Z3Vy1ZSjJqZG90WlVVUkJScEVxZTdEbC1FSGRWNnAycndYWEhTOUFOS1YxWkxtTE5jOE40NmdPV0puMm9kNg?oc=5"
+      "제목": "[단독]법관대표회의서 “법관 탄핵 반대 입장 내야” 안건 제안···채택 여부 주목 - 경향신문",
+      "발행": "Mon, 30 Nov 2026 01:55:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6d2xLRDlGRWZ1UzlLZVhFR0sxdDYtYTNLMXN5dXpvWWhZTFJYTldNVHF5OVY1UTkyVzNySkZESUs3VXNGYW9mQjBwSEJBekN4dzBnZmpER1dDZ9IBX0FVX3lxTFBOQ3NWRzJ0bnAyM2xMYW9OZVRzaDd1UDFqcE5HQnhnTkcyWE9FazFHcEd2MEoyS1FSei02NDY2eHdrdWFhejBFdUVJM3QyWm16a1pETjNfdWhVS2R6VmUw?oc=5"
     },
     {
       "분야": "주요뉴스",
-      "제목": "스페인 총선 돌입…보수·극우 연합에 정권 교체 유력 - 연합뉴스TV",
-      "발행": "Sat, 28 Nov 2026 23:58:00 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YMVd1Q2xsUl83Nk5nMHZvS3JBYXlEdGs1SE1SR0pEVzBsX1JFT3ZYNThuRGtTajdxX0pxa2JxdXF4SWRYc25zNGtETlFmQmg4QVljZ0MxSnlJWHpkQk9GOFd1T3BJcE0?oc=5"
+      "제목": "민주 31.8% 국힘 42.6%…與 지지율 4년10개월 만에 최저 [리얼미터] - 조선일보",
+      "발행": "Mon, 30 Nov 2026 00:20:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZWZ3Q0tCNmhXZkN1aWJLYWZsTjFkVHBjNzA3TEdMa1ZiVUNIY3dqQ1hwR1htMmEyc0F2TXpUcUdDRDk5OXlsVzRKakx4T19EeFZraElfLVptUF9yNjFXSWU5RUJWdzlzTTZVU0xST3IzRFNwbjhkS19feVM0Y0VhdmJXNGE1c0wtRnU2X2J6elQ?oc=5"
     },
     {
       "분야": "주요뉴스",
-      "제목": "하루 새 10도 ‘뚝’ 최저기온 영하권…감기 조심하세요~ - 한겨레",
-      "발행": "Sun, 29 Nov 2026 02:08:00 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FTGVtYmNwYnhfS0Y0MW5LZUczdnZ5eXhYWDNJVWpBY1FFM3NjRDlCbDBKN0owVnFGZjVkay1MQklXYWYzRUxScVRKRS1XcTZYcDN3cnRfMkF0NVdpOW42cHVvWUNCUHZXNGJ6YlNVVEhJZw?oc=5"
+      "제목": "국민의힘 최고위서 또 충돌…“윽박 지르면 통합되나” “어설픈 통합은 배신” - KBS 뉴스",
+      "발행": "Mon, 30 Nov 2026 02:25:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QQzV5c0dXa2hFeFNHVklPVWhkMXBnaGJFbWhPX1puWnBVbHRCbkx1Y3hvS1RIQnVFYU10aFJFTDFTbnRwLUhFeHNYMzN3c1B0WkRCZTF3V1JtZDg?oc=5"
     },
     {
       "분야": "주요뉴스",
-      "제목": "토익 부정행위 걸려도 채용기업은 모른다?…사후 통보제도 없어 - 연합뉴스",
-      "발행": "Sat, 28 Nov 2026 23:00:04 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjaWJxeHRfV0ZqbFVpdExwejVFTkRMbzItZjJBdmNNS3d6TC1KQjNvczRMc2lvQ2JCRWFwUWFPaFBEWnprR1hnRlZFdzRQcUo3Q05VRVZtal9xdVnSAWBBVV95cUxQY1d0UGNkRHFiM1ZoYlNFVEZULVZFWWliZExrQkt2RGtwVWpwX1Q0RHQtXzNmZ0JjZS04UXJmWTA3d1NSRmRvYW5lMGQyVkRmWU9YTE40T0YzT1o3UkczSGw?oc=5"
+      "제목": "LH, 5년간 수도권 공공주택 49만7000호 착공·182조 발주 - Chosunbiz",
+      "발행": "Mon, 30 Nov 2026 00:45:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaEI5dGpQbHpDU3JqRUhxTzV1Q1Nta2xDNnFWWWJXcW9pZVR0YUV5Nk93UnVXRHAwdTk3N0FqWUpZejlxWkoya3kxTVVqajFnOGlLX2V3QmNadm84YXNubzFNcXJGdlNNVE1ORExWekZTeTd5RVNIcGlnbmlWUXVQeGRydnVtdkgwRHRBZV83ZTJwZ28wRXlZONIBrAFBVV95cUxPUHdCTGw5eTRQQk1hSWdlNDNQYWE1NC1xYkxJN1dKZkZWMHJ3UUhPTnhrVDktUlV0Q2gyU2xNRkVjSDI2MmxsZmRJY0J0N0dMUk04eklIUkRFeUNsNW5DdzRONDBjbmxYbEZLSU56VzlOdl93QXdWTTkxb1RxZ1ZZMHpJU3dfQkZTVzBYXzVtOWc1T0lYR1dkbV91dlo2ZWpTRGUyUXpnMDJneWI0?oc=5"
     },
     {
       "분야": "주요뉴스",
-      "제목": "건강검진서 폐암 의심 소견 놓친 의사에 3억5000만 원 배상 판결 - 한국일보",
-      "발행": "Sun, 29 Nov 2026 01:16:00 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sTkNzZ1NFelV4Uk5tYWUzYmJjbjR2SWVleFJ0Q3ZrZVZYTEdjbnVrYTlKUDZxc1VFN0NnMEc3YXNQSEpwRFJSdTFiMzlrYW13Zmo1dDhacWczOWY4T3I2ZjhvaWNYTG44WmFBMUZR0gFzQVVfeXFMUENPVWpROVBtdWJadHNUdHFfbW02WW01Sl9ueFdIUF80WlExb1Z6a3hZcjdXQ21RSkxneWdtdllBbmFWaHpLWmdMemJqV1RVelY3b2Q1Znh6MXV2WlRJSWx3SUZybVB0V25sWFVaR0VjVWJrUQ?oc=5"
+      "제목": "[속보]이용철 법무장관 “공소취소는 검사들이 순리에 따라 처리할 것” - 경향신문",
+      "발행": "Mon, 30 Nov 2026 00:57:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8ybm1UUUpNemcwX1p0OFprXzdwQlRtRGdJNXh0U082TUl2OXM4bUptTFhnZkVKbzZLNEloZGhJZnBUMGs4dWZ3SmtHT1p0c01VNzhBZnQ4UlVwd9IBX0FVX3lxTE5KXzhyWE1hb29xeXFpT1d6X1VfN3FibmxJR0pnQTFiTk4xbnpVOVRzSjF0REgybURWSDhlcEFzMW5JQ2NGVFJLa1YxSGVkMGtFRU9UNlJYbnBQRFRnZGxj?oc=5"
     },
     {
       "분야": "주요뉴스",
-      "제목": "경찰, ‘전 연인 협박·스토킹’ 남경필 전 경기지사 아들 구속영장 신청 - 경향신문",
-      "발행": "Sat, 28 Nov 2026 10:31:00 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ERm9ZVUdKUEc5bjJlSy05OExxOENGRFg1dXUyWDhRdHVjUWU1YnhMNUxQbnNYNm1Lb1pRdjgxcXJRc2pmVnBKSC1RZ3R5YVBZNlNlWnM5a3VwQdIBX0FVX3lxTE5HY0Jtd1ZQSDB6amNlN2JDOFdJdG9SWDU5R1E2NkhoNllESFNZcTN5enNEaVAxZkRxdGd3cjVtV0VwN0h3SUJ0Q1pxbWhYdFBnbDFPUVkxTzItSmRsN0tz?oc=5"
+      "제목": "한양대 논술고사서 초소형 카메라·휴대전화 적발‥20대 후반 남성 검거 - MBC 뉴스",
+      "발행": "Mon, 30 Nov 2026 01:11:28 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43UEZfUnZqTWgzU3FSNjltblo1TDV2SnRpR0RfNW84cFhFaUZDakgwZzBXMzFrcWYzNWdTZ1VlMkFVXzdZUHJGVzJ6OHpma0RZdG1pWUhVdWcteHV2elRRRVRTZW5USW5zNWxXOGVja0lkNEw5NEJJ0gF3QVVfeXFMTUpjdTZHVEtGTm1BZlJzZ1Vjb25NaDMtZVltQW5DUGZHMGZwZ3VCVXZNcl96Q0c0bl9qSGtXcjJuSHNvbDM5U1gwYU04cmVPNjlJTjA4a1AyazdGbERYczZsU1NZdzFCNUJxQk1ZemhDU1VmRnZGWEk?oc=5"
     },
     {
       "분야": "주요뉴스",
-      "제목": "“맛있는 거 사줄게” 초등생에 술 권하고 강제추행한 남성…집행유예 받았다 - 매일경제",
-      "발행": "Sun, 29 Nov 2026 00:28:46 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QYU8wLUJaUnJUcWVqdEZpVklVRWUyMVVXcXZuZmRoek9nRzI3YmstT1ZyckdyMXB0YnRSb2p6eXJhVXNnLTFrWUxqdTVqTl9RMGh4NQ?oc=5"
+      "제목": "경찰, ‘리트 부정행위 의혹’ 이진우 압수품 분석…공범 수사 진행 중 - KBS 뉴스",
+      "발행": "Mon, 30 Nov 2026 03:01:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52dVJTSzNnaFdva1g1TUZaaWV4SUx0UVByVWljeVdPbHBCMmJEU2JCRkV5UUdiTkotMXBQaVdWTVNkQlRsZ0JCLWtweUw1UkltYWZ4REY4S1N2NUQ1ZmU5ZEJsR0ladw?oc=5"
     },
     {
       "분야": "국제",
-      "제목": "“젤렌스키, ’푸틴 자존심’ 크림대교 완파 지시“ - 연합뉴스TV",
-      "발행": "Sun, 29 Nov 2026 02:44:00 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yTmZLQkV2WDY3ZWJ3U1VCcE5YVVJYeGN1NEVEM2tpaFpXeWNxVEpMWW03SU1ISHNIUHd2eHpfeWtHblJiVzl1OHVzYngzck9ZNkVQMEFGT1ZVNXRFT2V1d3J6bW5FR00?oc=5"
+      "제목": "[속보] 김정은, 시진핑 초청으로 중국 국빈 방문 예정 - 한겨레",
+      "발행": "Mon, 30 Nov 2026 01:18:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUUNGUlRsMlBsQmhxTDA3YUc1Q0NMaUFBSTI0cGxNTzdDeGVpRkVia0RJUGV6aC14aVZvQjFPUFE2bjZtaWdZV0padUZaOWVZUUZKMHNNS3dGVXVpbTZ4MTlRSTVpT0RqWnJHRA?oc=5"
     },
     {
       "분야": "국제",
-      "제목": "스페인 총선 돌입…보수·극우 연합으로 정권 교체 유력 - 연합뉴스",
-      "발행": "Sat, 28 Nov 2026 23:00:01 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pN1lTa190SFFyNmtKQlhXck9Namd6TWd6aG40UEJWWjlSWDVheENLcWFEUFk5aWF1TnNNdWVTdlROeUc2ZUdsSXd0aWU5VWk1aE9iZ04tSzlwdXPSAWBBVV95cUxNQUZhRE1Qb19jU241Mnh1OFdGZWZ0XzNMZUFVNVlLVEFaSzRNbm9CTTJPdVFBVDRrcWs3VnNKM1MtcGFkbnl2aUJvaGdNbkRtZnVjVGlJUXFMNU9jOERzUEI?oc=5"
+      "제목": "젤렌스키, 푸틴 자존심 짓밟나…“완전히 파괴하라” 크림대교 저격 명령 [배틀라인] - 서울신문",
+      "발행": "Sun, 29 Nov 2026 23:24:14 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mM1VWeDZKenFRTHpSejRKRmlDa0VLNm42aDliR0t5N2doYWIxTVVCbzF1TkdGcEtrczUySlFyZ3o0bmpRVFhSSVpGdENtU3VFYmxVbTNKTzE2MmtTSUU2N2FjZEhFSFRIWkhoMTdsRThtcnZmb1pZ?oc=5"
     },
     {
       "분야": "국제",
-      "제목": "\"12월 초 북중정상회담 가능성‥단둥 철로 주변 가림막 등장\" - MBC 뉴스",
-      "발행": "Sat, 28 Nov 2026 23:53:29 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WWk1pbDdVWHhvWTBhTE9RaEhzaWlRRE9ZUy1pa3VnWnU4LVo4ejN2am5TSUtKQVBzU05RbUtCSnI1R1RkYXFENE44T0lJd3RCNkRaOGZUb21kajQtN1RBbDctLURhbXlFYmw2Q2htZEZmcHVC0gF0QVVfeXFMUGsyYUVBalBtSzVLQm50czcwU2N2c3NlNFJMekp4cjhsZ1FiQ2JmYV9SS0RPYmdMYzVubjRxenBjblpTQklKWHlhdlo5OUw2TDVIVk4zVmZ1WG1yTGhXV0xWZHM1dmFDZFFZN2Y3ZUlXcjllWEo?oc=5"
+      "제목": "스페인 주거난·이민 문제에 우향우…8년 만에 정권교체 확실시(종합) - 연합뉴스",
+      "발행": "Mon, 30 Nov 2026 00:03:57 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHS2VGTDVvR0o2UEpqdGVhR055dXNuOGRIOV9Gb3I0WG9QQlR0V1B4eTVHX2Qxbk5pUjBHWDk2OW14enpaNXg4NHRhdWZCaENlOTk4aU9wODZqbU0?oc=5"
     },
     {
       "분야": "국제",
-      "제목": "사우디·후티, 서로 수도 겨냥 공격…\"리야드행 순항미사일 요격\" - 뉴스1",
-      "발행": "Sat, 28 Nov 2026 14:29:25 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rdTNNVVZfbS14a2NRYzRwT0xRTXlzUE1EWjZlYlV5bGEtc3k4R3JGMFExWnVoMVkxR180Zkg4V3paeXlMVTItZlpjNFk4TVU3N0tfUW55ZGdGSlBqVFJWOW9R?oc=5"
+      "제목": "DS증권 \"러우전쟁 전장 확대…韓무기 매력도 더 높아져\" - 연합뉴스",
+      "발행": "Sun, 29 Nov 2026 23:24:46 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ESjNuVmhKSTJVd1FaNU5vWGdTdlpuMTdYSS1kb3RrMk11U2hta09sa04zQnZ1WEdIRTAtd1hJbUdOdmRUa2l5eElWVXBjYXMzTTdlWUIzV1oyemPSAWBBVV95cUxQZEt4T0pJblFOYk5GTUNKOXhWYkJNMzdDZjg3QWR4ay1ZQ0VxZWluZEdEMk9ldU5aZkZUMmd3RzctdktQX3dweXYzVkJRbThCX041SVEzUmxwU3ZmUDlOZkQ?oc=5"
     },
     {
       "분야": "국제",
-      "제목": "美 LA 인근 5.0 지진…착륙하던 여객기 재이륙 소동 빚어 - 뉴스핌",
-      "발행": "Sun, 29 Nov 2026 02:24:00 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JWm8wRG9oNEtEQlNWX3IwTzBlTzBVOUo0X1NEY2kyWUp0d0tJc04tT0FjaXdYUjhDbHRrTzM1RmdNYUlaNThOMU9XbGpSVE9JVjlNODFCSUE4U1JR?oc=5"
+      "제목": "\"가짜 C4 판 무기상과 손잡았다\"…英 관료, 재직 중 회사 차려 - 이데일리",
+      "발행": "Mon, 30 Nov 2026 01:08:47 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObU9NUXlfb01SZl9UTnlfWGRCdk9vNEgxMUIxcVVHTmhZeXFvSUlUa0VnOGhzRnlPajVaeDNxY2taRGxZUEFEYVE4WW5UQ3ljRDFkS0xBNm5YakhHRWd0M3dLSE4xdzh4YUwzUWFMRHQ5aGZFeVh4NU93cmg0ZkYzag?oc=5"
     },
     {
       "분야": "국제",
-      "제목": "타이완 야당 국민당, 지방선거서 수도 타이베이 수성 - VOA 한국어 홈페이지",
-      "발행": "Sat, 28 Nov 2026 21:34:05 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kc3owMDNaU3E2UWg4ZmRwS3IzR0tONktYdXFpUkFCTVNxLUpJeEJwOXRoRzRJUm9QMVFvM3lPenI4N0VSM1RRc3J6VVVkQzcy0gFTQVVfeXFMUFVTbjI0UlI2NWlsblN2QU1UVXpQaFZjbnFIeXpSRkZLQ29ZVkxFMWI2WEtZOWNScjNQZVQ2bzcyZUYzNlVrekMwWFBKSFlTdzFtY2M?oc=5"
+      "제목": "'장모님이 아내가 됐다'…막장 드라마인 줄 알았더니 - 한국경제",
+      "발행": "Sun, 29 Nov 2026 09:58:15 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxbWVjMVdVODhXclpsczl4UVptbHdfTWdFbHZoSV9pa1E2S0NRV2RrOFp6RjVNM05mRER6czYwUU1GYzB2UjJWUmMwLXU4NkpiYnpuVU1HUnpiZw?oc=5"
     },
     {
       "분야": "국제",
-      "제목": "“곰이 불쌍해” 먹이 주러 산에 간 日 여성들…다치자 “책임져라” [핫이슈] - 나우뉴스",
-      "발행": "Sun, 29 Nov 2026 01:41:52 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vRXN4aGloZmZ1MTVVcWg0aFVqRnQ3VWRJa0hZcUlTa1YzSkNJcjhLNVVxOTBGVGdMX3BETVJjeE5jTE9oSW5MUFdRZVpRY0RUU0didkx0Umt6R280OGh3RjVyZ1FyTnVRS0MxQTBpY2o?oc=5"
+      "제목": "트럼프·밴스, 이례적 주말 골프 회동 … 젠슨 황 의회 출석 앞두고 주목 - 뉴데일리",
+      "발행": "Sun, 29 Nov 2026 22:41:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16RDl6NmFRYWc2MEZBVnB2S0pCeVNZMi1zUFU0aktjOWNVcVZmZURCWm9ZR3dVeFVjaHVZS1F1M3Z4aEw2OGRTTTdyS1FGRUplM0lGSVBMR2FyM2FDWnFNV2VzRVFNLS11SjduNXVDYzU4b1YwZ0tZTW9XZ9IBgAFBVV95cUxPNG9HU2FueGRNcG5zZXVkLTUtUjh2Wi1qMUFEMDVkcXZRNzdMR3VuY3B1WFdJRVlycEotbVh3V1pVNXpaVUp3aTFSY0xOdFZaZV9RYVRoUkZpWE9ZT3hmaGJJam9PbnIzV1V4c19DY0NGa2s4cHVPd25DMXN5UWhFbw?oc=5"
     },
     {
       "분야": "국제",
-      "제목": "뉴욕서 100번째 추수감사절 행진…’케데헌’ 더피에 이재도 등장 - 연합뉴스TV",
-      "발행": "Sun, 29 Nov 2026 00:09:00 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mRXNVaWJVUFdMa2pmS1ZFNXVyemc2Z3ZsUDVNMHJRYjJOc3N4UEZBdi1oQXd1TTRnRGZacnpzdEo5ZzZvdEJGMjczNGR5bUJpRUtsdEZoa2hPTTVLQWVCV0dMc2tCY28?oc=5"
+      "제목": "러, 우크라 담배공장 공습…\"탄약·군수품 제조\" - 연합뉴스TV",
+      "발행": "Mon, 30 Nov 2026 00:50:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5STzJkTEdzdEl0NUh1QmNOUnBIYmUtSXhSZGhiR2phdHJjMUFqQWstSkFpM0F6RXA3UjdIdW1UaEwwNTd6LW5fS09qbFpsa2tKVHlYUjZ4VVVXTmpXV1N6MlpwbFJiYzg?oc=5"
     },
     {
       "분야": "국제",
-      "제목": "\"이란, 중동 미군 겨냥시 스타링크 무단 이용…머스크 격분\" - 연합뉴스TV",
-      "발행": "Sat, 28 Nov 2026 23:52:00 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YaWVHQnNXalR2TU1yVURzSU9QNk9FU2diZE16MVNfb19SWG9fT3FDSFE5NXRVanRQZDIwVE5xQ1p4Vkd5ZjFkdy1yTHFVRGJDWGVhczNFTVhRM2pVeFZBRmtpNVBmTEk?oc=5"
+      "제목": "예멘 후티 반군 \"사우디 제2도시 제다 항구·가스시설 타격\" - 뉴스핌",
+      "발행": "Sun, 29 Nov 2026 23:50:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhOHpNWGY3eVozeTZRSXBYT3JRelVNWW1ndzV1LV9JSDQ5dU5VaGxPcnZpdXJ4NGlPNUhpVUxtMHF6VTZlZHdONDE1d0NuSWxCLUhqUURsdE8yVzZu?oc=5"
     },
     {
       "분야": "국제",
-      "제목": "네타냐후 연정협상 막히자 가자·서안 난타…희생자 속출 - 연합뉴스",
-      "발행": "Sun, 29 Nov 2026 03:11:27 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mcGFzLUgtRG5sZEJDVzBoSmpINjdSTGhzMWsxVXI5bFdyak1kT2JSY0FnUFlpZmRPRjNKMHdHX0xPbG55V09wcEVQd0NBTlRBZFBIcTRVaE9XUlXSAWBBVV95cUxPbmhtRmUydVFmUXB0S3VTcUNUYkgycURqZmtKV25hZl9CMjVMTl9OSi1FekZGbkFjbGJwTEJRSHlBZlpLWmkzSTBSSHBBR240cVpVMVB6b3ZSeDJ4RjJMeEQ?oc=5"
+      "제목": "\"여진만 100회 이상\"…美 LA서 대규모 지진 발생 우려도 - 연합뉴스",
+      "발행": "Sun, 29 Nov 2026 22:33:18 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Idl9mS1NNdDAtSjZOTm55VGxzWUdLWmpwM09zLU1FQnM1TW1rT1FURFFHWEhCVWRIN2NUaTJIelFUaHJnbGZSWE1LYnJUTFJfMS16YkRfUUxpNU3SAWBBVV95cUxQNUNFQ0JmTDlHNTY2N2JZSlR1ejdRNTg2RjgzZlAzMUx2dy14SGRoRjYwU2ROV2w3YVd2SV9XTHgtYU4xWUNvRjFWSENBSUhGYV81WjhONnhwZjRjdVU5MkI?oc=5"
     },
     {
       "분야": "비즈니스",
-      "제목": "젠슨 황 한마디에 또 출렁?…오천피 회복 여부 가를 '변수' [주간전망] - 한국경제",
-      "발행": "Sat, 28 Nov 2026 23:00:08 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TT2xCMFZXVzg3VG1OYllVblZFU2M0N2drS01JeTNQTnF6NjVBbkE2cEtuMXhvQmNyQTNPNkZfaTI3THB6RW5udXFOTkNxOXN6ZnlsNXNVeWsxQQ?oc=5"
+      "제목": "증권·은행 같이 돈대는 증안펀드…증권주 뛰고 은행주 주춤한 이유는 - 연합인포맥스",
+      "발행": "Mon, 30 Nov 2026 00:02:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RY1l1VngxWmlTUTFqcnExZmNEeGtiZy1UVHlPQVQxOG9NbzVERFVfTTJnMm16YXZuanhuZE4yZmMtWmxrZGtuRmNZdU5GMk1fVVFsOFJiT0s2U2FQVFh5bkpCc2hmMEZlNVFMcF9nb1Y?oc=5"
     },
     {
       "분야": "비즈니스",
-      "제목": "'10조 증안펀드' 운용지침 개정 논의…일시·장소 비공개 - 머니투데이 - 머니투데이",
-      "발행": "Sun, 29 Nov 2026 01:33:49 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qOXBRS2gwTnhXelNyaVNNS3gxdXpfZ29JU3ZyN0pBNlE3ZXg0RmQyb0lNVUtmQ3o1VV90YVVNNW1OWC1INU90dTlUSHJGMlVtNUdOSlVHcHVZdVVQSDVjbG03OGpVbjhB0gFuQVVfeXFMT2lqYl82VjNhamlybzM0OWNacWhtOFdvTXM0RTBRWG9xVEJyblVuT3NBS0xpZ01pYm5JV0tVRjEydlAtTDY2VTE1RnFtaGFxTGdzS3JnX2lRS1Zaem4zcE5rWmpKRV9NSXJ2NzA3WHc?oc=5"
+      "제목": "산업생산 1년 만에 최대폭 하락‥소비·투자까지 트리플 감소 - MBC 뉴스",
+      "발행": "Mon, 30 Nov 2026 00:12:46 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xZDVmUDVsUXBCVkRvQ0FObGJyWm0xdW5RUWVXRWN2Q1JBUGlBb1oteGhwTjhLSUNiRUVPSXBmU1lBYmhBTllzQy1UVE5qR2R2TlZZaUxrLTVvc2xDUmxVSDNxV0VBcFE3YkNJakQzbzVHMmsz0gF0QVVfeXFMUE9Nbk9wUUhYclYwaVNObklLRldBQkN5R3oydUkzeDRfdGhzN1J2VjZJV29TZnNkQXNFeC1oNkhkOFpkQzdMbmdkUjZ0N2hXUktPTFJiZ29KMEdRSmg0RU54bTd0dklCRDFJVl9LVDA3bFp0czE?oc=5"
     },
     {
       "분야": "비즈니스",
-      "제목": "종부세 내는 개인 7%가 세액 절반 부담…내년 고가주택 과세 강화 - 연합인포맥스",
-      "발행": "Sat, 28 Nov 2026 22:35:00 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jaTBvazhzckgxeXJQb2FzVTBmZXkxYnRhdjkzdHpwVmI2QWNfUzFtamkzZ2NFZVd6OTJheU9tNDhSeTBweGExTm1sU196ZFJLUTlHYlFtVHFDbTBYVHNmRWtIMHJIcmM4cEVaMW92RS0?oc=5"
+      "제목": "트럼프 “젠슨 황, 양키스 베이브 루스 같은 인물···우리의 천재 보호해야” - 경향신문",
+      "발행": "Sun, 29 Nov 2026 23:57:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzMU5qZkZoNkZOOUpWSFdaQ0RjQ0I1OG1hOVN0aXVkNlExZDMtNHZObnpUVEpSeXMzNUsyVmNWanZ2M3Q1d2dfTXlTc0I2YV9WNXJjOVJOZVh0Z9IBX0FVX3lxTFBZeFItYVdqbjBSalFKWnVwTmVrYlFXSVFOdUJJZGE4X05YaG5mTmdnRkFocHRscVdxcjBaaFh5X2w4T0lPa3kwekh0NmFqQmhtRTM5Y3BZOHVGSlRxeGhZ?oc=5"
     },
     {
       "분야": "비즈니스",
-      "제목": "BGF리테일, 중기부 상생 포상 2관왕…사업영역 보호·동반성장 - 연합뉴스",
-      "발행": "Sun, 29 Nov 2026 00:03:50 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oZHNldS1talhOQ1hfYWVOYzY0WHRORUpFNjluLXBSV25xaDd6UmloX3pJN0RweTZCcnFwcTE5ODBjLTZBeU9EdV9TT1BzeVF2dnpsTHdwUm5JNEXSAWBBVV95cUxOSGg2aGh6YmJxMzktSHBvNlBISW9jaW9KV0NKMWliWWVOUXZVMU92U2FNZXFDS255eGxqa0tiaHQwRTNkTDdwVFI4M2Y3RUs0N2VjYzFyUEZBZ2RUQ0lGWjg?oc=5"
+      "제목": "[속보] 코스피, 증안펀드 기대감에 3%대 강세 - 조선일보",
+      "발행": "Mon, 30 Nov 2026 00:03:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZnUzWFRLYzg4b1FCdXlJcTgzOW1aUDJmWThaeW4zOTZTOXNOR1NGWlVmSVk0MXFTZ1hkZmQ0Q3owdVAxVVRHejMyTUpwMmhyNkktbkxSWFo3Y2pkTWFWTUZ2TWczSmNINTd4TE0tLW1xb2hwU3VZNndlcFg5RnZ6bQ?oc=5"
     },
     {
       "분야": "비즈니스",
-      "제목": "수출·물가·가계 자산 성적표 나온다…美 고용도 촉각 [한동훈의 위클리 전망대] - 서울경제",
-      "발행": "Sun, 29 Nov 2026 01:00:14 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53V29lT1VIRDJoVTYtdjBBM2JyYk9aZ2tkXzUtZ1lUaGpFX1ptcVBtdXhQa2VXX0JZbzlzaDFHVkRqc2FiSUtoVEFuQW9PNVhoVkHSAVNBVV95cUxQS0tPV3NvRHd4TXRTb18xRVlBUV9odk5kWkZTdWxHVlluVXJTSzRJV3ZyQ09hSTItVFhrZmt4NXEwSkxTSDZBRjRzbDRoY1M5TkhGOA?oc=5"
+      "제목": "고용노동부, DL그룹 이해욱 회장 갑질 논란 경위 파악 나서 - KBS 뉴스",
+      "발행": "Mon, 30 Nov 2026 02:25:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4M25BRGh5ODgyUEdXYVRwTVZWRzFfUURFTmdqSXNrc3NRbG9wdGswYlE0M25tZDE4MUh1WVdDSXBfTXRrTnBBUHJKaGlKLUtkYkFMa1BxbC1pVnc?oc=5"
     },
     {
       "분야": "비즈니스",
-      "제목": "\"금리 오르면 이자부담 가구 소비 위축…내수 회복 지연 우려\" - 연합뉴스",
-      "발행": "Sun, 29 Nov 2026 02:00:03 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kVklOMG1LTDlYanp1b1FIeDdUOEtzUWM3cTdocHRRVE9saXRtNFJpMzRXcG1VWlpGTDMtNW1zU21WSDNSXzlEcWpGdC1uN1MzcFRHZUI4U3FaMFnSAWBBVV95cUxOVXlUdzEyN096blhOVXlQMzFYWXg4Mi1oc3BiR055a3c1cklpaFByZmNoWWJtRG8taXVEbzVxV2YyMHlTM0ZyRjNmUVctdUNWejBkbmNrbHdsTTk2QzVSY3I?oc=5"
+      "제목": "“닷컴버블 붕괴 때보다 심하잖아”…외신도 주목한 롤러코스피 - 매일경제",
+      "발행": "Sun, 29 Nov 2026 23:59:25 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6d2Y1YlpDX2tjeWpiSFRHZ1o4MEpGTmxTcUE1SURJSk9TZ1VPVG42N0dnMk5hMzAzajhaM0NkSEIyY3ptSUh2ek0yR1Q0bVJUYmc?oc=5"
     },
     {
       "분야": "비즈니스",
-      "제목": "반도체는 '성과급 잔치', 서민은 '이자 폭탄'…4% 성장의 '양극화 청구서' - 뉴스1",
-      "발행": "Sat, 28 Nov 2026 21:35:00 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qR3FpVTUtMHI2MEhMS3k1dDZBZ2lNd2RoTFJGOTBtUkgyVUxxRTc5cjAtQ3h5TnZrMGFGQThlVG8yNGRfU2NsTnBnd0ZKVzlENGk0eQ?oc=5"
+      "제목": "[단독]집 사려고 빌린 사내대출 8천억 돌파 - 매일경제",
+      "발행": "Mon, 30 Nov 2026 00:35:47 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQc1VVc1VLSHpBTTFMdXFCV3MzMVpodVEwQ2o5bjhZU201NHUtY0QwVml5TnZLdjNkWk5ZRG9sY2JjQXNRVUU3ZU5fdGYtbzdHRktTMDZfSEo?oc=5"
     },
     {
       "분야": "비즈니스",
-      "제목": "이랜드월드, 이틀 연속 상생협력 정부 표창⋯동반성장 성과 인정 - 이투데이",
-      "발행": "Sun, 29 Nov 2026 00:53:00 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OZE9ycU5Vc3J4OHlxTWtrOTVyckJYU2xsbk9nU2E5VFlPVFNvMjlRRHZXRktLdTM3dkdwWXl4clc0a2wtLXd2bnMzaUxkYV90YWg3cA?oc=5"
+      "제목": "OPEC+, 생산 목표 재조정 내년 6월로 연기…회원국 간 이견(종합2보) - 연합인포맥스",
+      "발행": "Sun, 29 Nov 2026 18:40:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xenJPQ0xMeUh6X2xJTFdCRXpscDJHcFR2ci1lNDE2bDhLWHRVQXJQS3ZVNV96dm1SaVJzX1puLTdQc2wzSEhTcEgxRUxjSlk1c3VMelV6bENad01IVGk1NUpsWGY0ZGd5LWRDeVJJNmg?oc=5"
     },
     {
       "분야": "비즈니스",
-      "제목": "AI 투자 우려 속 기술주 반등…나스닥 2.3% 상승 [뉴욕증시] - 한국경제",
-      "발행": "Fri, 27 Nov 2026 22:11:30 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52cEZ1OTRDdVh5Qm1oaF9VbnpIbDJwcnJfT25SUElHXzMxeTlBb2dxMkZ0U0NZUF9Fc0VUdzBvTmZfMGlYV0NrQUZYc0RaV05qRW1GQ2JoOGhFZw?oc=5"
+      "제목": "이 대통령 “핵심지 집값 수십억씩 떨어져…폭락 대비 공공 매입 검토” - 한겨레",
+      "발행": "Sun, 29 Nov 2026 16:27:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lTlZtVFpsMFRkZTRoeXJaY29BZGttbVI5Y3ZubE1VcDZXREY4YWYyMVh2cVQ3RWN3ZlN2cG45eDlLWm9ndHdjOHB2NjdaNDZXYXZNX0tQckN5TDZxYV9qS0lEdUpGNEp2Wlc4?oc=5"
     },
     {
       "분야": "비즈니스",
-      "제목": "상반기 14개였던 ‘황제주’ 4개로… 하이닉스도 100만원선 ‘아슬’ - Chosunbiz",
-      "발행": "Sun, 29 Nov 2026 00:43:00 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSVdrVnBoQ0ZuR3diaFpFdzRJRW80YXNtV0UzMGs1UV9uUy1UTDZOOE4tdlV3VndKQ2YzMnVxWHVBSHZDY2hsSU5vNS1JWTZTYjA5Y09LcGplV01aSkY3WjZ0eEtrT19Tb0tNQWw4LXY4bkV4WXdjVlcyNHRmUmhUcVBtM1BvYjDSAZsBQVVfeXFMT3ZPY1p5LXBBMHIxSVEwQ0tMN2YyR2h0Sm1NLVZ5WEctTGZ3SFRaQlFTekY1bEFKZW4tSnh3YVdjUlIxcnZJbmxJWGpCeWFOYlpzV054cFJVbzYwSmlCd19CR1VKMlRMVmZJczhlWHJPNTJDbjl3ZFRVdVZRdlYwdy1YUllrNDNrOW8wdW1yaXZfT25Dc2x4V2FYNHc?oc=5"
+      "제목": "한국 ‘커닝 논란’ 부른 스마트 안경, 미국 일터에서도 골머리 - JTBC",
+      "발행": "Sun, 29 Nov 2026 22:28:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rdU80WWNUdmtteGdpV25JYVlqOWdWRUN3Q2d4NUJpc19kRkNReVR6ZVRnTy1rOXVwWHFYSE5WUXJhY2lKTjc5dFpNRWxIMWt0amM2MA?oc=5"
     },
     {
       "분야": "과학기술",
-      "제목": "“대다수에 공부의 종말 올 겁니다”…AI 과학자가 내다본 교육의 미래 - 한겨레",
-      "발행": "Sat, 28 Nov 2026 12:54:00 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84QUZPT2ZaX1lhR245bDVTRGtGQjJZRklqdGRFM1V6MTJPcTZqR1JvZnhyS0tlMEhnNnBDdHp5WTZmTjJUOWVyT1U0T1J4cGoxVWdkb05pTjdUenpvem8yMWZTRQ?oc=5"
-    },
-    {
-      "분야": "과학기술",
-      "제목": "젠슨 황 불륜녀, 무슨 짓을 한거야…중국 시설서 발견된 물건 '충격' - 네이트",
-      "발행": "Fri, 27 Nov 2026 22:26:00 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02MDRwLUdSRDJjNTZMLUtOTTc1QklRWElYOUZROVIzT2xMdUpCeEZLdjJaTTl3OThtTlA2U2k3U2lUcFZCMWhwdDVmaDhqTm5taW9tdlRn?oc=5"
-    },
-    {
-      "분야": "과학기술",
-      "제목": "[단독] 삼성전자, 내년 하반기부터 ‘인간형 로봇’ 공장 투입…두뇌는 엔비디아 칩 - 한겨레",
-      "발행": "Sun, 29 Nov 2026 02:59:00 GMT",
+      "제목": "[단독] 삼성전자 휴머노이드, 내년 하반기부터 공장 투입…두뇌는 엔비디아 칩 - 한겨레",
+      "발행": "Sun, 29 Nov 2026 12:24:00 GMT",
       "출처": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XbFJjNFBJZUxrQzNJV0doVDByWFlrbmZhNE0yQU9XQXNjaV92dUFLTVkzclRnYjdGazBQcEhXV3JqazRiLV9Bc19kNUVpTDE0V3pMR3U5bkVxbTgzV2ctZGNuZ25DZTcwWnc?oc=5"
     },
     {
       "분야": "과학기술",
-      "제목": "해뜨는 ‘동해’가 AI 거점으로... GS, 아시아 최대 데이터센터 첫 삽 - 조선일보",
-      "발행": "Sat, 28 Nov 2026 05:52:23 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUjd0NC15b2Rjb0otTmdRaC1TelM4b1RTUFI1UVFoY3JIa2g3dkFQdjRJTkFTZkxEZUlKNmYzbW5Vc1Y1SGVoLXVfS1dxbTAzQVBWUW9hWFBLcXUySnl2d3NOYVdCUGJyU2w3bG5LdUJKMEsyVkxfdnRSOE9QVHU3TA?oc=5"
+      "제목": "“中스파이 아니라며”…앨리스 황 데이터센터서 ‘젠슨황 비밀병기’ 발견 - 매일경제",
+      "발행": "Sun, 29 Nov 2026 11:51:27 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04SHFlby13ZjcyRDNQUnZnZmtSSHg2VkgwZE1aakZfT1dqdHJZb3pmLWZDcHhmM3FGcEpxeUVGRUxrcGtJNUQ2M0REN3kta0JncXc?oc=5"
     },
     {
       "분야": "과학기술",
-      "제목": "삼성전자, 로봇 다리·손·두뇌 원천 기술 확보… “생산현장에 우선 상용화” - Chosunbiz",
-      "발행": "Sun, 29 Nov 2026 02:07:00 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcUlfSklHNWh1SUxBQVZSY01HNU85cFdlUmg5NkJQR3FVX0c4RkM1V0V4dVVqUXNHd3lPSzNnUmh6blRzdWNtN2RkZnBmaUhrUEJ0R2p4S0xLLUdCblBDbDdrZHEyU05UdVpfbHk4ZDVaalRnN2VCZmNXU0s5TVVxd1RB0gGWAUFVX3lxTE1HNEZkbG5NcHRLeU50azlUTTVqY2RxdGVlUUdKQlBOREJMVVNwajZ1NjFTZzFnQlEwUmw2WWdNaWhxalJXSmZqV3ByTktvaVhTMHlkVHdMNEpwSVJBek9jd3d2ODFMdHVTRTF1Y0RwNE9hQWNJTGxxY3REUHFXTXhrNklzcHlhVUU2a1l2dHVDdlZwR044QQ?oc=5"
+      "제목": "與 내부서도 \"위헌 소지\"...찬성 '0명', 디지털자산법 국회 못 넘나 - 머니투데이 - 머니투데이",
+      "발행": "Sun, 29 Nov 2026 21:00:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53TGNWa3BYUzF5MnJKejBoSGtfbnA4STF6TmlvbTl1RElxQ3BYRkVnaG5nWFNIWjFsb2JlWnBLR2Q4Nl9hRWFRdjhoNnRIMFhCd0UtaDB4dHpNTU43TENTaGwwZy0xeHpuODE3adIBckFVX3lxTFBYVUhFNUp3Nl9seUE1bGNwUUJPcGRDYVNSWWxQYTNZMmFkczFuczNfYjI4dnBseDkyVkRsMm1MVGxfYmFHV3YtSkZXSlBWcFdZZ1I0cU50aWdTdWlLTV8tR1p1NEpoTlZBenNiM3RGcGYxZw?oc=5"
     },
     {
       "분야": "과학기술",
-      "제목": "[르포] 2600만원 車도 도심 자율주행은 기본… ‘더 똑똑한 전기차’ 격전장 된 광저우 - Chosunbiz",
-      "발행": "Sat, 28 Nov 2026 06:52:00 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03clpweGJyZ0NsWWk5RkpBamJ4ZVV2djdTWFU3VW9BMThyQ2dsVmV1U2dmSWF2VnlkNnJEbkhwNWh5NC15Xy1wckpXWk9PVWEtWTAxUVNsRG5UYVRRc1VuTzlYUHhOQ1hRb0FjN0dIUHE5R0tGTmNidHZwbmpQYTjSAZMBQVVfeXFMTW0xa2NxeGR0dGFSQnE3Z2dGNE1INkswNF9LeGdyWkJlc1FuSVhaemNKOHljMnNMZUlKRHBUcmZDS0hCR2E0YUFCcWJMNzFtLVh3OUpLQlZtMkFVNnRocHAwR3NCS1dMa0x6WEU4T3JKUnRHbGJ5ZHUzM0FTWjlFN0MxVXRucUlST3h2d01hUG9VTUU0?oc=5"
+      "제목": "폐원전 뜯었더니 1000조 쏟아졌다…'세계 최초' 노리는 한국 [김리안의 에네르기파WAR] - 한국경제",
+      "발행": "Sun, 29 Nov 2026 01:40:03 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CX004dURBTF94NmNlX2hhYnBrM2FiSnYzYXBzclpvbHQxM2NubHNYOWY2XzRkbnpkNUhJNDlQRlctdXZmOGRuQVYxNUJfelpUMWNaWmpPZnprdw?oc=5"
     },
     {
       "분야": "과학기술",
-      "제목": "12만원에 사서 70만원에 팔았다⋯ 용산 ‘칩테크’ 열풍 - 국민일보",
-      "발행": "Fri, 27 Nov 2026 20:22:00 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92ZEN0ZDg5NXpTaU9LV09SNUtRb0pfMkhWV2E0b1NJWXpYc0JvU3FIMHpiUnNGd21lclRZcmltTHpkdS1sV3dhbTJYMXRQUUdEdUl5a1c3Y2Y?oc=5"
+      "제목": "삼현, 북미 최상위 휴머노이드 기업 핵심 액추에이터 모듈 단독 수주…12월 첫 출하·내년 연산 50만개 생산능력 구축 추진 - 파이낸셜포스트",
+      "발행": "Sun, 29 Nov 2026 23:07:57 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40NTlBLVowS003NWQ2UUFhVkgzSVRKNzA5UUVMVWs1ejh3Z3ppVC1qbEdReVVnZGFwY2lTUTUtMkNiSHc3TWQ3eXE5WTVWWnZQdk8yRFp0WlM4M1ZGbm1LTzg0amJmWXUwZmtSaEZYZjBmSVEy?oc=5"
     },
     {
       "분야": "과학기술",
-      "제목": "3주간 스마트폰 없이 지냈더니 기적이 일어났다? - 조선일보",
-      "발행": "Fri, 27 Nov 2026 20:45:01 GMT",
-      "출처": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdS1YY1I5eFVObF9Ba19QTS03cllJVGxOQUlZNndtZ2pPYThCWTU0bzlfWjNGZ2VyMXNvXzFTV3NaNXc0a2dmaktJNExSMjBHY1c0enN0dXh1WkpaZDJ2MUFtWlZNX0RDMnBuQm1HOGZ5QnNqNHhuajVhYW0wa2hoYUxac3Q?oc=5"
+      "제목": "한양대 논술고사서 초소형 카메라 적발…20대 수험생 체포 - 한겨레",
+      "발행": "Mon, 30 Nov 2026 01:47:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yQ1dJWEM0RG9aR3IyT2pvcTFkaDdXV21ubkZFQW13dnY1b3BwbWJJVmNGUUR2Q2V0NU5DZmxyQXJKa2FLLTBNWThvMXY3bHR0V21fSWhrSWQ0NmJWT2JCUVF5VG9yS2F6NlJOaDBvMWh6UQ?oc=5"
+    },
+    {
+      "분야": "과학기술",
+      "제목": "이란, 美 ‘스타링크’ 활용해 미군 때렸다…머스크 격노 - 동아일보",
+      "발행": "Sun, 29 Nov 2026 00:59:00 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VczRpVkxNNWFTSGV3ZjVwVmsybVZJdUR5VEoxczRSNFRjdEduRXdyYVhtb00zbWVxUEVDQ3ktZmlwb2psbk9nUGMyX3FRVklLLUZtSm1GZ3J2NnNieHl5clpyd0FNRkxvUFRDOGhSRVVMZknSAWZBVV95cUxNelBPbHFzS24teWZwN2tmVHVHNDBfTzh2NkdlWi1nQlNURkdxd2JJSXQ3R3p3YS1fRGwtX191UnhmS1BPMVdDZUMzMTg0N2NHNTNNc2NxNDZ2NjhoMHpEVUVVLVRsZ1E?oc=5"
+    },
+    {
+      "분야": "과학기술",
+      "제목": "[영상] 갤럭시S27 울트라 영상 또 유출…디자인 확 달라졌네 - 지디넷코리아",
+      "발행": "Sun, 29 Nov 2026 23:22:21 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkZUJuRTNGbGx0anpPNU5ORzJMVk1BVnc1X0g5WEl6WXNIR1puT0NmbmUxRG40NTh6dC1oeFotOGpLTjk0VzRsa3pfNW1HS3NGNDN4TVd3?oc=5"
+    },
+    {
+      "분야": "과학기술",
+      "제목": "“코스피 5000선 다시 뚫을까”…젠슨 황 청문회·증안펀드에 쏠린 눈 - 매일경제",
+      "발행": "Sun, 29 Nov 2026 23:05:24 GMT",
+      "출처": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sOW8xZmY2SzJfWTFmVkVuekF3dUZuRmJzTlBkWlVwZjI1dVp2R2U2blVIdFV1X2JxZ2ZTSDAwOWdBcnFuTHdxclVKN0NfMjJ6OVE?oc=5"
     }
   ],
   "markets": {
@@ -282,11 +288,11 @@
         "name": "코스피",
         "symbol": "^KS11",
         "group": "국내",
-        "price": 4915.68,
-        "change_pct": 4.34007485885457,
-        "as_of": "2026-11-27T20:05:40+09:00",
-        "session_date": "2026-11-27",
-        "session_state": "최근 정규장",
+        "price": 5117.3,
+        "change_pct": 4.101565134609397,
+        "as_of": "2026-11-30T12:07:20+09:00",
+        "session_date": "2026-11-30",
+        "session_state": "장중",
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5EKS11/"
       },
@@ -294,11 +300,11 @@
         "name": "코스닥",
         "symbol": "^KQ11",
         "group": "국내",
-        "price": 708.99,
-        "change_pct": 8.125539680948425,
-        "as_of": "2026-11-27T20:05:40+09:00",
-        "session_date": "2026-11-27",
-        "session_state": "최근 정규장",
+        "price": 733.58,
+        "change_pct": 3.468315505765629,
+        "as_of": "2026-11-30T12:07:20+09:00",
+        "session_date": "2026-11-30",
+        "session_state": "장중",
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5EKQ11/"
       },
@@ -306,11 +312,11 @@
         "name": "삼성전자",
         "symbol": "005930.KS",
         "group": "종목",
-        "price": 179100.0,
-        "change_pct": 4.553415061295962,
-        "as_of": "2026-11-27T15:30:04+09:00",
-        "session_date": "2026-11-27",
-        "session_state": "최근 정규장",
+        "price": 186200.0,
+        "change_pct": 3.964265773310993,
+        "as_of": "2026-11-30T12:07:23+09:00",
+        "session_date": "2026-11-30",
+        "session_state": "장중",
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/005930.KS/"
       },
@@ -318,11 +324,11 @@
         "name": "에스케이하이닉스",
         "symbol": "000660.KS",
         "group": "종목",
-        "price": 1110000.0,
-        "change_pct": 5.4131054131054235,
-        "as_of": "2026-11-27T15:30:19+09:00",
-        "session_date": "2026-11-27",
-        "session_state": "최근 정규장",
+        "price": 1197000.0,
+        "change_pct": 7.837837837837847,
+        "as_of": "2026-11-30T12:07:23+09:00",
+        "session_date": "2026-11-30",
+        "session_state": "장중",
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/000660.KS/"
       },
@@ -330,9 +336,9 @@
         "name": "비트코인",
         "symbol": "KRW-BTC",
         "group": "코인",
-        "price": 80550000.0,
-        "change_pct": -0.30323659,
-        "as_of": "2026-11-29T12:42:07.617000+09:00",
+        "price": 81682000.0,
+        "change_pct": 0.27252639,
+        "as_of": "2026-11-30T12:27:24.614000+09:00",
         "source": "Upbit",
         "url": "https://api.upbit.com/v1/ticker",
         "comparison": "전일 종가 대비, UTC 0시 기준"
@@ -341,9 +347,9 @@
         "name": "이더리움",
         "symbol": "KRW-ETH",
         "group": "코인",
-        "price": 2232000.0,
-        "change_pct": -0.44603033000000003,
-        "as_of": "2026-11-29T12:42:07.399000+09:00",
+        "price": 2258000.0,
+        "change_pct": 0.44483986000000003,
+        "as_of": "2026-11-30T12:27:22.231000+09:00",
         "source": "Upbit",
         "url": "https://api.upbit.com/v1/ticker",
         "comparison": "전일 종가 대비, UTC 0시 기준"
@@ -352,9 +358,9 @@
         "name": "수이",
         "symbol": "KRW-SUI",
         "group": "코인",
-        "price": 884.0,
-        "change_pct": -1.00783875,
-        "as_of": "2026-11-29T12:41:30.340000+09:00",
+        "price": 890.0,
+        "change_pct": 0.0,
+        "as_of": "2026-11-30T12:27:24.536000+09:00",
         "source": "Upbit",
         "url": "https://api.upbit.com/v1/ticker",
         "comparison": "전일 종가 대비, UTC 0시 기준"
@@ -363,9 +369,9 @@
     "errors": []
   },
   "writer": {
-    "closing": "오늘 하루는 눈앞의 일들을 서둘러 마치려 애쓰기보다 마음의 한숨을 가볍게 내쉬어보세요.\n천천히 걸어도 나만의 목적지에 다다르고 있다는 사실을 잊지 않으셨으면 좋겠습니다.\n정기님, 스스로를 다정하게 토닥이며 마음 편안한 하루 보내세요.",
+    "closing": "오늘 하루는 거창한 무언가를 증명하려 애쓰기보다, 내 마음의 온도를 가만히 돌봐주는 시간에 집중해보면 어떨까요.\n주변의 소란스러움 속에서도 나만의 기분과 중심을 가만히 지켜내는 것만으로도 충분히 아름다운 하루니까요.\n정기님, 오늘은 내 안의 평온을 챙기며 한결 온화한 하루 보내세요.",
     "validation": {
-      "fact_tokens_used": 37,
+      "fact_tokens_used": 38,
       "news_ids": [
         0,
         1,
@@ -382,7 +388,7 @@
         "crypto",
         "closing"
       ],
-      "recent_closings_checked": 17
+      "recent_closings_checked": 18
     },
     "engine": "gemini",
     "model": "gemini-3.6-flash"
@@ -392,6 +398,6 @@
     "model": "eleven_multilingual_v2",
     "speed": 0.96,
     "stability": 0.75,
-    "chunks": 5
+    "chunks": 6
   }
 }
