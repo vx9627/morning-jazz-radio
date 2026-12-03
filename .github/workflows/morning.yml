@@ -1,9 +1,7 @@
 name: Generate Morning Radio
 
 on:
-  schedule:
-    - cron: '15 22 * * 0-4' # KST Mon-Fri 07:15
-    - cron: '15 23 * * 5,6' # KST Sat-Sun 08:15
+  # Automatic generation paused at the user's request.
   workflow_dispatch:
     inputs:
       mode:
@@ -24,6 +22,7 @@ concurrency:
 
 jobs:
   build:
+    if: ${{ false }} # Generation paused, including manual runs.
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
